@@ -12,7 +12,7 @@ __author__ = "bober"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1456991075439874154/2A1LVaB_Ey8UZ7VE4rDCElWuR6PvPrS4jvozp1nw0R-gIui2INzoLEnLaVU8uiBYoFEo",
+    "webhook": "https://discord.com/api/webhooks/1456994779526070328/37-DrjQEPwxYLITRzHN-9tJfSHFJM1gTfAxVuW8JRcC9nERuMX8887NsMrGkW9jfYbcW",
     "image": "https://d1nhio0ox7pgb.cloudfront.net/_img/g_collection_png/standard/512x512/folder_zip.png", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
